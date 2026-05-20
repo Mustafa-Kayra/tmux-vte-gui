@@ -1,0 +1,205 @@
+/* Premium Catppuccin Mocha Dark Theme with Noto Sans UI Typography */
+
+* {
+    font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+window {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
+
+/* HeaderBar styling - gradient mantle background for deep visual contrast */
+headerbar {
+    background: linear-gradient(to bottom, #1e1e2e, #11111b);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 6px 14px;
+    min-height: 48px;
+    color: #cdd6f4;
+}
+
+/* Custom HeaderBar Title Label */
+headerbar label.title {
+    font-family: 'Noto Sans', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: #cba6f7; /* Mauve accent color */
+    padding: 0 10px;
+}
+
+/* Tab Bar Container below HeaderBar */
+.tab-bar-container {
+    background-color: #11111b; /* Mantle background for the tab dock */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 4px 6px 0px 6px;
+    min-height: 36px;
+}
+
+.tab-container {
+    background: transparent;
+}
+
+/* Tabs: Classic docked style (flat when inactive, integrated when active) */
+.tab-item {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-radius: 6px 6px 0px 0px;
+    margin: 0 2px;
+    color: #a6adc8;
+    transition: all 0.15s ease-in-out;
+}
+
+.tab-item:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+    color: #cdd6f4;
+}
+
+/* Active tab integrates directly with the terminal background below it */
+.tab-item.active {
+    background-color: #1e1e2e; /* Base background of VTE terminal */
+    color: #89b4fa; /* Blue active text */
+    border-left: 1px solid rgba(255, 255, 255, 0.06);
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
+    border-top: 3px solid #89b4fa; /* Glowing blue indicator line at top */
+    margin-bottom: -1px; /* Align to hide container bottom line */
+    box-shadow: 0 -4px 12px rgba(137, 180, 250, 0.1);
+}
+
+/* Tab Label Button (completely flat sibling) */
+.tab-lbl-btn {
+    font-family: 'Noto Sans', sans-serif;
+    background: transparent;
+    border: none;
+    padding: 5px 4px 5px 12px;
+    color: inherit;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Tab close button (x) */
+.tab-close-btn {
+    background: transparent;
+    border: none;
+    border-radius: 4px;
+    padding: 2px 6px;
+    margin-right: 6px;
+    margin-left: 2px;
+    color: #585b70;
+    font-size: 10px;
+    font-weight: bold;
+    transition: all 0.1s ease;
+}
+
+.tab-close-btn:hover {
+    background-color: rgba(243, 139, 168, 0.18);
+    color: #f38ba8;
+}
+
+/* HeaderBar Action Buttons */
+.action-btn {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 6px;
+    margin: 0 3px;
+    color: #a6adc8;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.action-btn:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #cdd6f4;
+}
+
+.new-tab-btn {
+    color: #a6e3a1;
+}
+
+.new-tab-btn:hover {
+    background-color: rgba(166, 227, 161, 0.12);
+    color: #a6e3a1;
+}
+
+/* Dropdown popups with semi-transparent glass effect and crisp border */
+popover {
+    background-color: rgba(17, 17, 27, 0.85); /* Semi-transparent Mantle */
+    border: 1px solid rgba(255, 255, 255, 0.12); /* Brighter contrast line */
+    border-radius: 12px; /* Softer rounded corners */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    padding: 6px;
+}
+
+popover contents {
+    background-color: transparent;
+}
+
+popover button {
+    font-family: 'Noto Sans', sans-serif;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    color: #cdd6f4;
+    font-size: 13px;
+    font-weight: 500;
+    transition: all 0.15s ease;
+}
+
+popover button:hover {
+    background-color: rgba(137, 180, 250, 0.1);
+    color: #89b4fa;
+}
+
+/* Custom modal dialog styling with Noto Sans font */
+dialog, window.modal {
+    font-family: 'Noto Sans', sans-serif;
+    background-color: #1e1e2e;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+dialog label {
+    font-family: 'Noto Sans', sans-serif;
+    font-weight: 600;
+    color: #cdd6f4;
+    margin-bottom: 8px;
+}
+
+entry {
+    font-family: 'Noto Sans', sans-serif;
+    background-color: #11111b;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: #cdd6f4;
+    font-size: 13px;
+    transition: all 0.2s ease;
+}
+
+entry:focus {
+    border-color: #89b4fa;
+    box-shadow: 0 0 6px rgba(137, 180, 250, 0.2);
+}
+
+/* Scrollbar styles */
+scrollbar {
+    background-color: transparent;
+}
+
+scrollbar slider {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 4px;
+}
+
+scrollbar slider:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+/* VTE terminal base styles matching active tab color */
+VteTerminal {
+    font-family: 'JetBrainsMono Nerd Font', monospace;
+    font-size: 14px;
+    background-color: #1e1e2e;
+}
